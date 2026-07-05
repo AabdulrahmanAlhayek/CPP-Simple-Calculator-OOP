@@ -1,10 +1,3 @@
-مشروعي البسيط أثناء رحلة تعلمي لل OOP 
-
-عبارة عن آلة حاسبة بسيطة باستخدام لغة c++ 
-
-
-
-
 #include <iostream>
 using namespace std;
 class clsCalculator
